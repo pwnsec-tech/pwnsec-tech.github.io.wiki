@@ -114,8 +114,45 @@ Click the hook will locate the footnote[^footnote], and here is another footnote
 + [^footnote] 가 윗 첨자로 변경되어 클릭하면 하단에 reverse footnote 로 focusing 됨
 
 ### 3.7 Inline Code
+인라인 코드 사용 방법
 
+e.g.
+This is an example of `Inline Code`.
+```
+This is an example of `Inline Code`.
+```
 
+### 3.8 Code blocks
+코드 블록 사용 방법
+### Common
+
+```
+This is a common code snippet, without syntax highlight and line number.
+```
+
+### Specific Language
+코드 블록 처음 부분에 언어 유형을 넣어준다. (모르면은 edit 눌러서 보셈 ㅋ)
+```bash
+if [ $? -ne 0 ]; then
+  echo "The command was not successful.";
+  #do the needful / exit
+fi;
+```
+### 3.9 Mermaid SVG
+Mermaid 를 사용하면 다양한 다이어그램을 그려줄 수 있다. [참고 링크](https://mermaid.js.org/syntax/flowchart.html)
+```mermaid
+ gantt
+  title  Adding GANTT diagram functionality to mermaid
+  apple :a, 2017-07-20, 1w
+  banana :crit, b, 2017-07-23, 1d
+  cherry :active, c, after b a, 1d
+```
+
+### 3.10 Video
+영상을 임베딩시키는 방법
+```
+{% include embed/youtube.html id='Balreaj8Yqs' %}
+```
 
 
 
